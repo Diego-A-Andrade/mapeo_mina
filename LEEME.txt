@@ -1,0 +1,22 @@
+MAPEO GEOLÓGICO · PAQUETE PWA
+
+Contenido: index.html (app protegida con usuario y contraseña), manifest.webmanifest, sw.js, icon-192.png, icon-512.png, .nojekyll
+
+PUBLICAR EN GITHUB PAGES
+1. Crea un repositorio en GitHub (nombre p. ej. mapeo).
+2. Add file > Upload files: sube TODOS los archivos de este paquete (incluido .nojekyll) y confirma (Commit).
+3. Settings > Pages > Source: «Deploy from a branch», rama main, carpeta / (root). Guarda.
+4. Espera 1-2 minutos. La dirección queda: https://TU-USUARIO.github.io/mapeo/
+
+INSTALAR EN LA TABLET (Windows, Edge)
+1. Abre la dirección anterior en Microsoft Edge e inicia sesión con tu usuario y contraseña de la app.
+2. Menú ⋯ > Aplicaciones > Instalar este sitio como una aplicación (o el icono de instalar en la barra de direcciones).
+3. Abre la app desde Inicio. Funciona sin conexión; F11 la pone en pantalla completa.
+
+ACTUALIZAR
+Genera un paquete nuevo y vuelve a subir los archivos reemplazando los anteriores. La app instalada se actualiza sola la próxima vez que abra con internet (ciérrala y ábrela dos veces).
+
+NOTAS
+- El repositorio solo contiene texto cifrado: sin usuario y contraseña nadie puede abrir la app.
+- Los dibujos quedan guardados en la tablet; no se suben a GitHub.
+- Si el repositorio es público, no subas la versión administrador.
